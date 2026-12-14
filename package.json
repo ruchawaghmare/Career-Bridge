@@ -1,0 +1,11 @@
+{
+  "name": "career-bridge",
+  "version": "1.0.0",
+  "description": "Career Bridge - simple Node.js backend",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2"
+  }
+}

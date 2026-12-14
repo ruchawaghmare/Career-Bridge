@@ -1,0 +1,429 @@
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f6ff;
+    color: #172554;
+}
+
+/* HEADER */
+
+header {
+    background: #101c46;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span,
+footer span {
+    color: #38d9c5;
+}
+
+.logo small {
+    display: block;
+    font-size: 10px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #38d9c5;
+}
+
+/* REGISTER AND LOGIN BUTTONS */
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header-buttons a {
+    background: #38d9c5;
+    color: #101c46;
+    padding: 10px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.header-buttons a:hover {
+    background: #6844d9;
+    color: white;
+}
+
+.login {
+    background: #38d9c5;
+    color: #101c46;
+    padding: 10px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background: linear-gradient(
+        120deg,
+        #dceaff,
+        #e9e2ff
+    );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #008c91;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #6844d9;
+}
+
+.hero-content > p:not(.welcome) {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #08aaa9;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #6844d9;
+}
+
+/* SECTIONS */
+
+section:not(.hero) {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: #101c46;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.light-section {
+    background: #eaf0ff;
+}
+
+/* ABOUT */
+
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    line-height: 1.9;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 28px 22px;
+    border-radius: 15px;
+    width: 240px;
+    box-shadow: 0 5px 20px #00000012;
+    border-bottom: 4px solid #38d9c5;
+    transition: 0.3s;
+    line-height: 1.7;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #00000020;
+}
+
+.card h3 {
+    color: #6844d9;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.emoji {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 15px;
+    background: #d9f9f2;
+    color: #087c70;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* SEARCH */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    width: 350px;
+    max-width: 100%;
+}
+
+input,
+textarea {
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #6844d9;
+}
+
+button {
+    background: #6844d9;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #08aaa9;
+}
+
+.no-results {
+    width: 100%;
+    color: #dc2626;
+}
+
+/* CONTACT */
+
+#contactForm {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contactStatus {
+    margin-top: 15px;
+    color: #087c70;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101c46;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .header-buttons {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section:not(.hero) {
+        padding: 45px 5%;
+    }
+}
+
+/* LOGIN AND REGISTRATION */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(120deg, #dceaff, #e9e2ff);
+}
+
+.auth-container {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px #17255420;
+}
+
+.auth-container h1 {
+    text-align: center;
+    color: #101c46;
+    margin-bottom: 6px;
+}
+
+.auth-container h1 span {
+    color: #08aaa9;
+}
+
+.auth-container > p {
+    text-align: center;
+    margin-bottom: 12px;
+    color: #64748b;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.auth-container label {
+    font-weight: bold;
+    color: #172554;
+    margin-bottom: -3px;
+}
+
+.auth-container input,
+.auth-container select {
+    width: 100%;
+    padding: 11px;
+}
+
+.auth-container button {
+    margin-top: 5px;
+}
+
+/* LOGIN SPACING */
+
+.login-container {
+    max-width: 400px;
+}
+
+.login-container .auth-link {
+    margin-top: 10px;
+}
+
+/* REGISTER SPACING */
+
+.register-container {
+    max-width: 430px;
+    padding: 25px 30px;
+}
+
+.register-container form {
+    gap: 5px;
+}
+
+.register-container .auth-link {
+    margin-top: 10px;
+}
+
+/* LINKS */
+
+.auth-container a {
+    color: #6844d9;
+    text-decoration: none;
+    font-weight: bold;
+}
